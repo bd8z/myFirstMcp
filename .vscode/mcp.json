@@ -1,0 +1,24 @@
+{
+    "servers": {
+        "mcp-server-fastmcp": {
+            "type": "stdio",
+            "command": "uv",
+            "args": [
+                "--directory",
+                "${workspaceFolder}",
+                "run",
+                "mcpTools/mcp_main_fatmcp.py"
+            ]
+        },
+        "mcp-server-official": {
+            "type": "stdio",
+            "command": "uv",
+            "args": [
+                "--directory",
+                "${workspaceFolder}",
+                "run",
+                "mcpTools/mcp_main_officialmcp.py"
+            ]
+        }
+    }
+}
